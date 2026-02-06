@@ -1,0 +1,24 @@
+# BERTopic and ML
+bertopic==0.16.0
+scikit-learn>=1.0.0
+sentence-transformers>=2.2.0
+umap-learn>=0.5.0
+hdbscan>=0.8.0
+
+# Indonesian NLP
+sastrawi>=1.0.1
+nltk>=3.8.0
+
+# Data processing
+pandas>=1.5.0
+numpy>=1.23.0
+joblib>=1.2.0
+
+# Evaluation
+gensim>=4.3.0
+
+# Additional models
+model2vec>=0.1.0
+
+# Visualization
+plotly>=5.14.0
